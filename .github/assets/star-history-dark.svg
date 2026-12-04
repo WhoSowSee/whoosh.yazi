@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420" role="img" aria-labelledby="chart-title" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-<title id="chart-title">WhoSowSee/whoosh.yazi star history: 40 stars</title>
+<title id="chart-title">WhoSowSee/whoosh.yazi star history: 41 stars</title>
 <rect width="820" height="420" rx="6" fill="#0d1117"/>
 <text x="76" y="30" fill="#e6edf3" font-size="17" font-weight="600">Star History</text>
-<text x="792" y="30" text-anchor="end" fill="#8b949e" font-size="13">WhoSowSee/whoosh.yazi &#183; 40 stars</text>
+<text x="792" y="30" text-anchor="end" fill="#8b949e" font-size="13">WhoSowSee/whoosh.yazi &#183; 41 stars</text>
 <line x1="76" y1="368.0" x2="792" y2="368.0" stroke="#21262d"/>
 <text x="68" y="372.0" text-anchor="end" fill="#8b949e" font-size="11">0</text>
 <line x1="76" y1="307.2" x2="792" y2="307.2" stroke="#21262d"/>
@@ -17,11 +17,11 @@
 <text x="68" y="68.0" text-anchor="end" fill="#8b949e" font-size="11">50</text>
 <text x="76.0" y="388" text-anchor="start" fill="#8b949e" font-size="11">Aug 2025</text>
 <text x="255.0" y="388" text-anchor="middle" fill="#8b949e" font-size="11">Dec 2025</text>
-<text x="434.0" y="388" text-anchor="middle" fill="#8b949e" font-size="11">Mar 2026</text>
-<text x="613.0" y="388" text-anchor="middle" fill="#8b949e" font-size="11">Jul 2026</text>
-<text x="792.0" y="388" text-anchor="end" fill="#8b949e" font-size="11">Oct 2026</text>
+<text x="434.0" y="388" text-anchor="middle" fill="#8b949e" font-size="11">Apr 2026</text>
+<text x="613.0" y="388" text-anchor="middle" fill="#8b949e" font-size="11">Aug 2026</text>
+<text x="792.0" y="388" text-anchor="end" fill="#8b949e" font-size="11">Nov 2026</text>
 <line x1="76" y1="368" x2="792" y2="368" stroke="#30363d" stroke-width="1.5"/>
-<polygon points="76,368 76.0,361.9 79.3,349.8 80.9,343.7 89.1,337.6 97.3,331.5 103.9,325.4 108.8,313.3 113.7,301.1 118.6,289.0 121.9,282.9 141.5,276.8 143.2,270.7 149.7,264.6 161.2,252.5 182.5,246.4 516.7,240.3 533.1,234.2 543.0,228.2 549.5,222.1 564.3,216.0 565.9,203.8 569.2,197.8 575.7,191.7 610.1,185.6 613.4,179.5 628.2,173.4 634.7,167.4 647.8,161.3 659.3,155.2 660.9,149.1 723.2,143.0 746.1,137.0 760.9,130.9 792.0,124.8 792.0,368" fill="#58a6ff" fill-opacity="0.15"/>
-<polyline points="76.0,361.9 79.3,349.8 80.9,343.7 89.1,337.6 97.3,331.5 103.9,325.4 108.8,313.3 113.7,301.1 118.6,289.0 121.9,282.9 141.5,276.8 143.2,270.7 149.7,264.6 161.2,252.5 182.5,246.4 516.7,240.3 533.1,234.2 543.0,228.2 549.5,222.1 564.3,216.0 565.9,203.8 569.2,197.8 575.7,191.7 610.1,185.6 613.4,179.5 628.2,173.4 634.7,167.4 647.8,161.3 659.3,155.2 660.9,149.1 723.2,143.0 746.1,137.0 760.9,130.9 792.0,124.8" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="792.0" cy="124.8" r="3.5" fill="#58a6ff"/>
+<polygon points="76,368 76.0,361.9 79.1,349.8 80.6,343.7 88.3,337.6 96.0,331.5 102.2,325.4 106.8,313.3 111.4,301.1 116.0,289.0 119.1,282.9 137.6,276.8 139.1,270.7 145.3,264.6 156.1,252.5 176.1,246.4 490.2,240.3 505.6,234.2 514.8,228.2 521.0,222.1 534.9,216.0 536.4,203.8 539.5,197.8 545.6,191.7 578.0,185.6 581.0,179.5 594.9,173.4 601.1,167.4 613.4,161.3 624.2,155.2 625.7,149.1 684.2,143.0 705.8,137.0 719.6,130.9 748.9,124.8 792.0,118.7 792.0,368" fill="#58a6ff" fill-opacity="0.15"/>
+<polyline points="76.0,361.9 79.1,349.8 80.6,343.7 88.3,337.6 96.0,331.5 102.2,325.4 106.8,313.3 111.4,301.1 116.0,289.0 119.1,282.9 137.6,276.8 139.1,270.7 145.3,264.6 156.1,252.5 176.1,246.4 490.2,240.3 505.6,234.2 514.8,228.2 521.0,222.1 534.9,216.0 536.4,203.8 539.5,197.8 545.6,191.7 578.0,185.6 581.0,179.5 594.9,173.4 601.1,167.4 613.4,161.3 624.2,155.2 625.7,149.1 684.2,143.0 705.8,137.0 719.6,130.9 748.9,124.8 792.0,118.7" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="792.0" cy="118.7" r="3.5" fill="#58a6ff"/>
 </svg>
